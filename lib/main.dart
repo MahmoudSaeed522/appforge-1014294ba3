@@ -4,13 +4,6 @@ import 'screens/screen_2.dart';
 import 'screens/screen_3.dart';
 import 'screens/screen_4.dart';
 import 'screens/screen_5.dart';
-import 'screens/screen_6.dart';
-import 'screens/screen_7.dart';
-import 'screens/screen_8.dart';
-import 'screens/screen_9.dart';
-import 'screens/screen_10.dart';
-import 'screens/screen_11.dart';
-import 'screens/screen_12.dart';
 
 void main() => runApp(const AppForgeApp());
 
@@ -38,9 +31,9 @@ class Shell extends StatefulWidget {
 class _ShellState extends State<Shell> {
   int _index = 0;
 
-  static const List<String> _titles = <String>['شاشة الترحيب والتحميل', 'شاشة تسجيل الدخول والملف الشخصي', 'القائمة الرئيسية', 'شاشة خريطة المراحل والتحديات', 'شاشة إعدادات مباراة جديدة', 'شاشة رقعة الشطرنج الرئيسية', 'شاشة نتيجة المرحلة (الفوز/الخسارة)', 'شاشة وضع المبارزة الثنائية (محلياً)', 'شاشة متجر القطع واللوحات', 'شاشة الإنجازات والجوائز اليومية', 'شاشة 11', 'شاشة 12'];
+  static const List<String> _titles = <String>['الرئيسية', 'الرقعة والشطرنج', 'الإحصاءات', 'كيف تلعب', 'الإعدادات'];
 
-  static final List<Widget> _screens = <Widget>[Screen1(), Screen2(), Screen3(), Screen4(), Screen5(), Screen6(), Screen7(), Screen8(), Screen9(), Screen10(), Screen11(), Screen12()];
+  static final List<Widget> _screens = <Widget>[Screen1(), Screen2(), Screen3(), Screen4(), Screen5()];
 
   @override
   Widget build(BuildContext context) {
