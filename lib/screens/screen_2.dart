@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+
+class Screen2 extends StatelessWidget {
+  const Screen2({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(appBar: AppBar(title: Text('الملف الشخصي والحساب'), backgroundColor: Colors.indigo, foregroundColor: Colors.white), body: SingleChildScrollView(child: Padding(padding: EdgeInsets.all(16.0), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Center(child: Column(children: [CircleAvatar(radius: 50, backgroundColor: Colors.indigoAccent, child: Icon(Icons.person, size: 50, color: Colors.white)), SizedBox(h: 8, child: SizedBox(height: 8)), Text('سلطان الشطرنج', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)), Text('المستوى: خبير أساطير', style: TextStyle(color: Colors.amber[800]))])), SizedBox(height: 24), Card(child: Padding(padding: EdgeInsets.all(16.0), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text('إحصائيات اللاعب العامة', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)), Divider(), SizedBox(height: 8), Row(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [Column(children: [Text('142', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.green)), Text('انتصارات', style: TextStyle(color: Colors.grey))]), Column(children: [Text('38', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.red)), Text('هزائم', style: TextStyle(color: Colors.grey))]), Column(children: [Text('2,450', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.indigo)), Text('النقاط', style: TextStyle(color: Colors.grey))])])]))), SizedBox(height: 16), Text('إعدادات الحساب', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)), SizedBox(height: 8), TextField(decoration: InputDecoration(labelText: 'اسم اللاعب', border: OutlineInputBorder(), prefixIcon: Icon(Icons.edit))), SizedBox(height: 16), SizedBox(width: double.infinity, child: FilledButton.icon(onPressed: () {}, icon: Icon(Icons.cloud_sync), label: Text('ربط الحساب السحابي (Google Play / Apple)')))]))));
+  }
+}
